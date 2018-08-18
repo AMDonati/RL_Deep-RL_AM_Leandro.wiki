@@ -1,0 +1,28 @@
+## Ressources
+### Intro to RL: 
+* First lecture of D.Silver Class: https://www.youtube.com/watch?v=2pWv7GOvuf0&list=PLqYmG7hTraZDM-OYHWgPebj2MfCFzFObQ
+* Partie Introduction of the book of Sutton & Barto: http://incompleteideas.net/book/bookdraft2017nov5.pdf
+
+### Intro to Deep RL: 
+* Deep RL - An overview: https://arxiv.org/pdf/1701.07274.pdf
+
+### Markov Chains / MDP
+* Second lecture of D.Silver class: https://www.youtube.com/watch?v=lfHX2hHRMVQ&index=2&list=PLqYmG7hTraZDM-OYHWgPebj2MfCFzFObQ
+
+### Hidden Markov Models - theory
+* http://www.cs.au.dk/~cstorm/courses/PRiB/slides/hidden-markov-models-1.pdf
+* http://mlg.eng.cam.ac.uk/zoubin/papers/ijprai.pdf
+* https://www.ece.ucsb.edu/Faculty/Rabiner/ece259/Reprints/tutorial%20on%20hmm%20and%20applications.pdf
+
+#### videos
+* https://www.youtube.com/watch?v=jY2E6ExLxaw
+* https://www.youtube.com/watch?v=kqSzLo9fenk
+* https://www.youtube.com/watch?v=mNSQ-prhgsw
+
+### HMM - some code: 
+* Implementing a HMM from scratch: https://gist.github.com/dougalsutherland/1329976
+* Other scratch implementation of HMM: https://github.com/aldengolab/hidden-markov-model
+
+#### Python libraries for HMMs: 
+* https://github.com/lopatovsky/HMMs
+* https://github.com/hmmlearn/hmmlearn#hmmlearn-- (not maintained)
