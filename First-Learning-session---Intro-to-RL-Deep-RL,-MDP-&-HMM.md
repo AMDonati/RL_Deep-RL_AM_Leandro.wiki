@@ -14,10 +14,11 @@
 * http://mlg.eng.cam.ac.uk/zoubin/papers/ijprai.pdf
 * https://www.ece.ucsb.edu/Faculty/Rabiner/ece259/Reprints/tutorial%20on%20hmm%20and%20applications.pdf
 
-#### videos
+#### videos/ MOOCs
 * https://www.youtube.com/watch?v=jY2E6ExLxaw
 * https://www.youtube.com/watch?v=kqSzLo9fenk
 * https://www.youtube.com/watch?v=mNSQ-prhgsw
+* Udemy MOOC: https://www.udemy.com/unsupervised-machine-learning-hidden-markov-models-in-python/
 
 ### HMM - some code: 
 * Implementing a HMM from scratch: https://gist.github.com/dougalsutherland/1329976
