@@ -1,17 +1,17 @@
 ## Ressources
 ### Intro to RL: 
-* First lecture of D.Silver Class: https://www.youtube.com/watch?v=2pWv7GOvuf0&list=PLqYmG7hTraZDM-OYHWgPebj2MfCFzFObQ
+* First lecture of D.Silver Class: https://www.youtube.com/watch?v=2pWv7GOvuf0&list=PLqYmG7hTraZDM-OYHWgPebj2MfCFzFObQ (**_AM: watched_**)
 * Partie Introduction of the book of Sutton & Barto: http://incompleteideas.net/book/bookdraft2017nov5.pdf
 
 ### Intro to Deep RL: 
-* Deep RL - An overview: https://arxiv.org/pdf/1701.07274.pdf
+* Deep RL - An overview: https://arxiv.org/pdf/1701.07274.pdf (**_AM: read until p13_**)
 
 ### Markov Chains / MDP
 * Second lecture of D.Silver class: https://www.youtube.com/watch?v=lfHX2hHRMVQ&index=2&list=PLqYmG7hTraZDM-OYHWgPebj2MfCFzFObQ
 
 ### Hidden Markov Models - theory
-* http://www.cs.au.dk/~cstorm/courses/PRiB/slides/hidden-markov-models-1.pdf
-* http://mlg.eng.cam.ac.uk/zoubin/papers/ijprai.pdf
+* http://www.cs.au.dk/~cstorm/courses/PRiB/slides/hidden-markov-models-1.pdf (**_AM: read**)
+* http://mlg.eng.cam.ac.uk/zoubin/papers/ijprai.pdf (**_AM: read until page 3**)
 * https://www.ece.ucsb.edu/Faculty/Rabiner/ece259/Reprints/tutorial%20on%20hmm%20and%20applications.pdf
 
 #### videos/ MOOCs
