@@ -13,6 +13,7 @@
 * http://www.cs.au.dk/~cstorm/courses/PRiB/slides/hidden-markov-models-1.pdf (**_AM: read_**)
 * http://mlg.eng.cam.ac.uk/zoubin/papers/ijprai.pdf (**_AM: read until page 3_**)
 * https://www.ece.ucsb.edu/Faculty/Rabiner/ece259/Reprints/tutorial%20on%20hmm%20and%20applications.pdf
+* http://www.cs.jhu.edu/~langmea/resources/lecture_notes/hidden_markov_models.pdf (to look at)
 
 #### videos/ MOOCs
 * https://www.youtube.com/watch?v=jY2E6ExLxaw
